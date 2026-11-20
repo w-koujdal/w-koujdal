@@ -9,6 +9,8 @@
   ## 🚀 Projets
 
   - **Portfolio** → [w-koujdal.github.io](https://w-koujdal.github.io)
+  - **[Trieur](https://github.com/w-koujdal/trieur)** — Appli Android : retrouve captures, photos et documents par leur contenu, OCR 100 % hors ligne (Kotlin, Jetpack Compose)
+  - **[Trieur PC](https://github.com/w-koujdal/trieur-pc)** — Compagnon Windows : recherche entre PC et téléphone sur le Wi-Fi, échanges chiffrés (Kotlin)
   - **CYNA** — Application de cybersécurité (React + Node.js)
   - **Tatmi & Tajine** — Site vitrine (Next.js + Supabase)
 
