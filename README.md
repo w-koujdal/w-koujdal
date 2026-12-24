@@ -33,4 +33,4 @@ Développeur Full Stack basé en France. Je conçois des applications web et mob
 
 - Portfolio : [w-koujdal.github.io](https://w-koujdal.github.io)
 - LinkedIn : [Walid Koujdal](https://fr.linkedin.com/in/walid-koujdal-2a516b27b)
-- Email : [walid.koujdal@gmail.com](mailto:walid.koujdal@gmail.com)
+- Email : [walidkoujdal2003@gmail.com](mailto:walidkoujdal2003@gmail.com)
