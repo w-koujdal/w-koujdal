@@ -15,7 +15,6 @@ Développeur Full Stack basé en France. Je conçois des applications web et mob
 
 - **[Prestly](https://prestly.fr)** : SaaS de gestion pour artisans du bâtiment. Devis générés par IA en quelques secondes, signature électronique, suivi des paiements, avis clients automatisés et app mobile compagnon. *Next.js 16, Supabase, Stripe, React Native*
 - **[Berber Candy](https://berber-candy.vercel.app/)** : site d'un traiteur artisanal qui prend ses commandes sur Instagram, construit autour d'un formulaire qui rédige la demande et ouvre la conversation. SEO complet et images optimisées. *HTML, CSS, JavaScript, Vercel*
-- **[Paradise](https://paradise-saintgratien.vercel.app/)** : site vitrine d'un bar à dessert à Saint-Gratien, avec la carte, le concept et les événements. *Next.js, TypeScript, Supabase*
 
 ### Android (open source)
 
